@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.devdock/
+*.log
+.DS_Store
+coverage/

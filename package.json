@@ -1,0 +1,75 @@
+{
+  "name": "@waleedcodes/devdock",
+  "version": "0.1.0",
+  "description": "Local developer cockpit for emails, webhooks, server logs, and SQLite/Postgres — with a built-in MCP server for AI coding agents.",
+  "keywords": [
+    "devtool",
+    "smtp",
+    "webhooks",
+    "logs",
+    "sqlite",
+    "mcp",
+    "local-development",
+    "debugging",
+    "ai-agents"
+  ],
+  "license": "MIT",
+  "author": "waleedcodes",
+  "homepage": "https://github.com/waleedcodes/DevDock#readme",
+  "bugs": {
+    "url": "https://github.com/waleedcodes/DevDock/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/waleedcodes/DevDock.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "bin": {
+    "devdock": "./dist/cli/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dev": "tsx watch src/cli/index.ts --demo",
+    "dev:ui": "vite",
+    "build:server": "tsc -p tsconfig.server.json",
+    "build:ui": "vite build",
+    "build": "npm run build:server && npm run build:ui",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test dist/tests/*.test.js",
+    "test:src": "npm run build:server && node --test dist/tests/*.test.js"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.13.7",
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "@types/pg": "^8.23.1",
+    "commander": "^13.1.0",
+    "hono": "^4.7.5",
+    "mailparser": "^3.7.2",
+    "pg": "^8.23.1",
+    "smtp-server": "^3.13.6",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.3",
+    "@types/mailparser": "^3.10.0",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/smtp-server": "^3.5.13",
+    "@vitejs/plugin-react": "^4.4.1",
+    "lucide-react": "^0.487.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tailwindcss": "^4.1.3",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.5"
+  }
+}
