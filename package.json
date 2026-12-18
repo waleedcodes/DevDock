@@ -1,5 +1,5 @@
 {
-  "name": "@waleedcodes/devdock",
+  "name": "devdock-mcp",
   "version": "0.1.0",
   "description": "Local developer cockpit for emails, webhooks, server logs, and SQLite/Postgres — with a built-in MCP server for AI coding agents.",
   "keywords": [
@@ -28,7 +28,8 @@
     "node": ">=22.5.0"
   },
   "bin": {
-    "devdock": "./dist/cli/index.js"
+    "devdock": "./dist/cli/index.js",
+    "devdock-mcp": "./dist/cli/index.js"
   },
   "files": [
     "dist",

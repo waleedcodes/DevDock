@@ -1,12 +1,13 @@
 # DevDock
 
 [![CI](https://github.com/waleedcodes/DevDock/actions/workflows/ci.yml/badge.svg)](https://github.com/waleedcodes/DevDock/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/devdock-mcp.svg)](https://www.npmjs.com/package/devdock-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node.js >= 22.5](https://img.shields.io/badge/node-%3E%3D22.5.0-brightgreen.svg)](https://nodejs.org/)
 
 **Local Developer Cockpit for Emails, Webhooks, Server Logs, and SQLite/Postgres — with a built-in MCP Server for AI Coding Agents.**
 
-One command (`npx @waleedcodes/devdock`) starts everything on `http://127.0.0.1:4310` with zero Docker containers, zero cloud accounts, and zero native build dependencies.
+One command (`npx devdock-mcp`) starts everything on `http://127.0.0.1:4310` with zero Docker containers, zero cloud accounts, and zero native build dependencies.
 
 ---
 
@@ -27,7 +28,7 @@ When building full-stack apps locally (Next.js, Node, Python, Go, Laravel, etc.)
 Try DevDock immediately with realistic pre-seeded emails, webhooks, logs, and a sample SQLite database:
 
 ```bash
-npx @waleedcodes/devdock --demo
+npx devdock-mcp --demo
 ```
 
 Open **http://127.0.0.1:4310**.
@@ -39,7 +40,7 @@ Open **http://127.0.0.1:4310**.
 ### 1. Start the DevDock cockpit
 
 ```bash
-npx @waleedcodes/devdock
+npx devdock-mcp
 ```
 
 Options:
@@ -54,7 +55,7 @@ Options:
 ### 2. Stream logs from your dev server
 
 ```bash
-npx @waleedcodes/devdock run -- npm run dev
+npx devdock-mcp run -- npm run dev
 ```
 
 - If DevDock is not already running, `devdock run` starts it automatically.
@@ -66,7 +67,7 @@ npx @waleedcodes/devdock run -- npm run dev
 Auto-configure `.cursor/mcp.json`, `.mcp.json` (Claude Code), `.vscode/mcp.json`, and `.gitignore` in one command:
 
 ```bash
-npx @waleedcodes/devdock init
+npx devdock-mcp init
 ```
 
 #### Option A: Streamable HTTP (while DevDock is running)
@@ -88,7 +89,7 @@ npx @waleedcodes/devdock init
   "mcpServers": {
     "devdock": {
       "command": "npx",
-      "args": ["-y", "@waleedcodes/devdock", "mcp"]
+      "args": ["-y", "devdock-mcp", "mcp"]
     }
   }
 }

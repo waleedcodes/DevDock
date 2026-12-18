@@ -70,12 +70,12 @@ export function runDevDockInit(options: InitOptions): InitResult {
   const entry =
     transport === 'http'
       ? { url: `http://127.0.0.1:${port}/mcp` }
-      : { command: 'npx', args: ['-y', '@waleedcodes/devdock', 'mcp', '--dir', '.'] };
+      : { command: 'npx', args: ['-y', 'devdock-mcp', 'mcp', '--dir', '.'] };
 
   const vscodeEntry =
     transport === 'http'
       ? { type: 'http', url: `http://127.0.0.1:${port}/mcp` }
-      : { type: 'stdio', command: 'npx', args: ['-y', '@waleedcodes/devdock', 'mcp', '--dir', '.'] };
+      : { type: 'stdio', command: 'npx', args: ['-y', 'devdock-mcp', 'mcp', '--dir', '.'] };
 
   const updatedFiles: string[] = [];
 

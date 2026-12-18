@@ -234,7 +234,7 @@ program
     for (const file of result.updatedFiles) {
       process.stdout.write(`  ✓ Updated ${file}\n`);
     }
-    process.stdout.write('\nNext:\n  npx devdock --demo\n  npx devdock run -- npm run dev\n\n');
+    process.stdout.write('\nNext:\n  npx devdock-mcp --demo\n  npx devdock-mcp run -- npm run dev\n\n');
   });
 
 program.parseAsync(process.argv).catch((err) => {

@@ -89,7 +89,7 @@ export function McpSetupView({ config }: McpSetupViewProps) {
       mcpServers: {
         devdock: {
           command: 'npx',
-          args: ['-y', '@waleedcodes/devdock', 'mcp', '--dir', config.workspaceDir],
+          args: ['-y', 'devdock-mcp', 'mcp', '--dir', config.workspaceDir],
         },
       },
     },
@@ -107,7 +107,7 @@ STRIPE_WEBHOOK_URL=http://127.0.0.1:${config.httpPort}/hooks/stripe
 GITHUB_WEBHOOK_URL=http://127.0.0.1:${config.httpPort}/hooks/github
 
 # Stream app logs directly into DevDock
-# npx @waleedcodes/devdock run -- npm run dev`;
+# npx devdock-mcp run -- npm run dev`;
 
   return (
     <div className="h-full overflow-y-auto p-6">
@@ -121,7 +121,7 @@ GITHUB_WEBHOOK_URL=http://127.0.0.1:${config.httpPort}/hooks/github
             Expose your caught emails, webhooks, server logs, and SQLite/Postgres schema directly to
             Cursor, Claude Code, Windsurf, or Antigravity—run{' '}
             <code className="rounded bg-slate-800 px-1.5 py-0.5 text-xs text-blue-300">
-              npx @waleedcodes/devdock init
+              npx devdock-mcp init
             </code>{' '}
             to configure MCP files automatically.
           </p>

@@ -97,7 +97,7 @@ export function LogsView({ logs, onClear }: LogsViewProps) {
             <Terminal className="mb-3 h-10 w-10 text-slate-600" />
             <p className="text-sm font-medium text-slate-300">No logs captured yet</p>
             <p className="mt-1 max-w-md text-xs text-slate-500">
-              Run your app via <code className="text-slate-300">npx devdock run -- npm run dev</code>{' '}
+              Run your app via <code className="text-slate-300">npx devdock-mcp run -- npm run dev</code>{' '}
               or send logs via <code className="text-slate-300">POST /api/logs</code>.
             </p>
           </div>
