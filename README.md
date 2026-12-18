@@ -9,6 +9,15 @@
 
 One command (`npx devdock-mcp`) starts everything on `http://127.0.0.1:4310` with zero Docker containers, zero cloud accounts, and zero native build dependencies.
 
+![DevDock Emails & OTP Extraction](./docs/emails-preview.png)
+
+<details>
+<summary>More screenshots: Webhook Catcher, Signature Verification & 1-Click Replay</summary>
+
+![DevDock Webhooks & 1-Click Replay](./docs/webhooks-preview.png)
+
+</details>
+
 ---
 
 ## Why DevDock?
